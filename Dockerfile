@@ -18,9 +18,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 RUN mkdir -p /ComfyUI/models/diffusion_models \
              /ComfyUI/models/text_encoders \
              /ComfyUI/models/vae \
-             /ComfyUI/user/default \
-             /workspace/output \
-             /workspace/user
+             /ComfyUI/user/default
 
 COPY entrypoint.sh /usr/local/bin/entrypoint.sh
 RUN chmod +x /usr/local/bin/entrypoint.sh

@@ -46,6 +46,9 @@ echo "[ DONE  ] 모델 다운로드 완료"
 SERVICE_HOST="0.0.0.0"
 SERVICE_PORT="8188"
 
+# 마운트가 Dockerfile 사전 생성 디렉토리를 덮기 때문에 마운트 후 여기서 재생성
+mkdir -p /workspace/output /workspace/user
+
 cd /ComfyUI
 
 echo "[ START ] ComfyUI 기동 (host=${SERVICE_HOST}, port=${SERVICE_PORT})"
